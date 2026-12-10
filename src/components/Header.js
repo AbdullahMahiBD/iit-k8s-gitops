@@ -13,14 +13,14 @@ const Header = () => {
     <div className="hero">
       <div className="hero-content">
         <img src={DevOpsLogo} alt="DevOps" className="hero-image" />
-        <h1 className="hero-title">ADN GROUP</h1>
-        <p className="hero-subtitle">ADN Technologies Limited</p>
-        <p className="hero-subtitle-2">Dhaka, Bangladesh.</p>
+        <h1 className="hero-title">Institute of Information Technology</h1>
+        <p className="hero-subtitle">Jahangirnagar University</p>
+        <p className="hero-subtitle-2">Savar, Dhaka-1342, Bangladesh.</p>
         <p className="hero-date">{today}</p>
         <p className="hero-subtitle-2"> * * * </p>
       </div>
       <footer className="hero-footer">
-        &copy; {new Date().getFullYear()} ADN Project. All rights reserved.
+        &copy; {new Date().getFullYear()} IIT-JU Project. All rights reserved.
       </footer>
     </div>
   );
